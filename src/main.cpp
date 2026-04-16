@@ -23,13 +23,13 @@
 #define RELAY_JD3 24
 #define RELAY_JD4 25
 #define RELAY_JD5 26
-#define RELAY_JD6 27  // lampe escaliers
-#define RELAY_JD7 28  // lampe garage exterieure
-#define RELAY_JD8 29  // lampe garage interieure
-#define RELAY_JD9 30  // gachette porte
-#define RELAY_JD10 31 // lampe principale salon
-#define RELAY_JD11 32 // climatiseur (2)
-#define RELAY_JD12 33 // alimentation
+#define RELAY_JD6 27  
+#define RELAY_JD7 28  
+#define RELAY_JD8 29  
+#define RELAY_JD9 30  
+#define RELAY_JD10 31
+#define RELAY_JD11 32
+#define RELAY_JD12 33
 
 // ───── LOGICAL ALIASES ─────
 #define RELAY_KITCHEN1 RELAY_JD1
