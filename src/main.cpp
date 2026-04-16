@@ -6,8 +6,8 @@
 
 #define WIFI_SSID "IOT"
 #define WIFI_PASSWORD "123456789"
-#define API_KEY "AIzaSyCrAnFaXDmnqrZiH9f-jpVzuqN2eqknTCM"
-#define DATABASE_URL "https://iot-smart-home-f8fa9-default-rtdb.europe-west1.firebasedatabase.app"
+#define API_KEY ""
+#define DATABASE_URL ""
 
 // DHT22
 #define DHTPIN 23
